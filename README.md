@@ -53,7 +53,7 @@
 <td valign="top">
 ▌𝗔𝗯𝗼𝘂𝘁 𝗠𝗲
  
-- ⚡ **Coding since 2020** | Learning from `Google` & `Harvard`
+- ⚡ **Coding since 2020** | Learning from `Google` & `Harvard` & `YouTube` & `website` & `DSA`
 - 🧠 **Interests:** Software Engineering, AI, and Data Networking
 - 🗾 Japanese Language Course @ **関西国際学院** *(Kansai International Gakuin)*
 - 💻 Computer Science Course @ **大阪情報コンピュータ専門学校 OIC** *(Osaka Information Computer College)*
@@ -62,7 +62,7 @@
 <td valign="top">
 ▌自己紹介
  
-- ⚡ **2020年から**プログラミングを学習中 | `Google`や`Harvard`の講座で学習
+- ⚡ **2020年から**プログラミングを学習中 | `Google`や`Harvard`や`YouTube`や`website`や`DSA` の講座で学習
 - 🧠 **興味分野:** ソフトウェアエンジニアリング、AI、データネットワーキング
 - 🗾 **関西国際学院**にて日本語コースを受講
 - 💻 **大阪情報コンピュータ専門学校（OIC）**にて情報処理コースを受講
@@ -74,20 +74,20 @@
 <td valign="top">
 ▌𝗧𝗲𝗰𝗵 𝗦𝘁𝗮𝗰𝗸
  
-- **Languages:** `Java` · `Python` · `C` · `C++`
+- **Languages:** `Java` · `Python` · `C` · `C++` · `JS` · `TS` · `HTML` · `CSS`
 - **Operating Systems:** `Linux` · `Kali Linux` · `Arch Linux` · `Windows`
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,linux,arch,windows&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,ts,linux,arch,kali,windows&theme=dark" />
 <br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions,gitlab,prometheus&theme=dark" />
+<img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions,gitlab,git,github,react,notion,vercel,prometheus&theme=dark" />
 </td>
 <td valign="top">
 ▌技術スタック
  
-- **プログラミング言語:** `Java` · `Python` · `C` · `C++`
+- **プログラミング言語:** `Java` · `Python` · `C` · `C++` · `JS` · `TS` · `HTML` · `CSS`
 - **OS:** `Linux` · `Kali Linux` · `Arch Linux` · `Windows`
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,linux,arch,windows&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,ts,linux,arch,kali,windows&theme=dark" />
 <br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions,gitlab,prometheus&theme=dark" />
+<img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions,gitlab,git,github,react,notion,vercel,prometheus&theme=dark" />
 </td>
 </tr>
 <!-- Data Networking -->
