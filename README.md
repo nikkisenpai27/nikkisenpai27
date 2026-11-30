@@ -78,7 +78,7 @@
 - **Operating Systems:** `Linux` · `Kali Linux` · `Arch Linux` · `Windows`
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,ts,linux,arch,kali,windows&theme=dark" />
 <br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions,gitlab,git,github,react,notion,vercel,prometheus&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,aws,docker,terraform,githubactions,gitlab,git,github,react,notion,vercel,prometheus&theme=dark" />
 </td>
 <td valign="top">
 ▌技術スタック
@@ -87,7 +87,7 @@
 - **Operating Systems:** `Linux` · `Kali Linux` · `Arch Linux` · `Windows`
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,ts,linux,arch,kali,windows&theme=dark" />
 <br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions,gitlab,git,github,react,notion,vercel,prometheus&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,aws,docker,terraform,githubactions,gitlab,git,github,react,notion,vercel,prometheus&theme=dark" />
 </td>
 </tr>
 <!-- Data Networking -->
