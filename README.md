@@ -84,7 +84,7 @@
 ▌技術スタック
  
 - **プログラミング言語:** `Java` · `Python` · `C` · `C++` · `JS` · `TS` · `HTML` · `CSS`
-- **OS:** `Linux` · `Kali Linux` · `Arch Linux` · `Windows`
+- **Operating Systems:** `Linux` · `Kali Linux` · `Arch Linux` · `Windows`
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,ts,linux,arch,kali,windows&theme=dark" />
 <br/>
 <img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions,gitlab,git,github,react,notion,vercel,prometheus&theme=dark" />
