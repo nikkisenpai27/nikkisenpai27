@@ -16,6 +16,7 @@ from pathlib import Path
 USER = os.environ.get("GH_USER", "nikkisenpai27")
 TOKEN = os.environ.get("GH_TOKEN", "")
 SVG = Path(os.environ.get("SVG", "contribution-status.svg"))
+START_YEAR = int(os.environ.get("START_YEAR", "2020"))
 
 YEAR_Q = """query($l:String!,$f:DateTime!,$t:DateTime!){user(login:$l){
   contributionsCollection(from:$f,to:$t){
@@ -51,8 +52,9 @@ def fetch():
     if os.environ.get("MOCK"):
         return json.load(open(os.environ["MOCK"]))
     meta = gql(LANG_Q, {"l": USER})["user"]
-    created = int(meta["createdAt"][:4])
+    created = min(int(meta["createdAt"][:4]), START_YEAR)
     today = datetime.now(timezone.utc).date()
+    min_day, max_day = f"{created}-01-01", today.isoformat()
     days, tot = {}, dict(commits=0, prs=0, issues=0, reviews=0)
 
     for y in range(created, today.year + 1):
@@ -67,7 +69,8 @@ def fetch():
         tot["reviews"] += c["totalPullRequestReviewContributions"]
         for w in c["contributionCalendar"]["weeks"]:
             for d in w["contributionDays"]:
-                days[d["date"]] = d["contributionCount"]
+                if min_day <= d["date"] <= max_day:
+                    days[d["date"]] = d["contributionCount"]
 
     langs = {}
     for repo in meta["repositories"]["nodes"]:
