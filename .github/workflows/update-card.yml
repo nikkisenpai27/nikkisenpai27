@@ -2,11 +2,13 @@ name: Update contribution card
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
-  workflow_dispatch:
+    - cron: "0 3 * * *"          # every day at 03:00 UTC
+  workflow_dispatch:             # allow manual run from Actions tab
   push:
     branches: [main]
-    paths: [update_card.py]
+    paths:
+      - update_card.py
+      - .github/workflows/update-card.yml
 
 permissions:
   contents: write
@@ -15,16 +17,21 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Refresh card
+
+      - name: Refresh contribution card
         env:
           GH_USER: nikkisenpai27
           GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
         run: python update_card.py
-      - name: Commit if changed
+
+      - name: Commit & push if changed
         run: |
           if [ -n "$(git status --porcelain contribution-status.svg)" ]; then
             git config user.name "github-actions[bot]"
@@ -32,4 +39,6 @@ jobs:
             git add contribution-status.svg
             git commit -m "chore: update contribution card"
             git push
+          else
+            echo "No changes detected"
           fi
