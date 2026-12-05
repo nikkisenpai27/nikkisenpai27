@@ -165,11 +165,172 @@ Open to **collaborations**, **internships**, and **opportunities**.
 </td>
 </tr>
 </table>
+
 <img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" />
 
 <div align="center">
   <img src="./contribution-status.svg" alt="GitHub Contribution Status" width="100%">
 </div>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+### 🚀 Featured Projects / 注目プロジェクト
+
+<table>
+  <tr>
+    <th width="50%" align="center">🇬🇧 English</th>
+    <th width="50%" align="center">🇯🇵 日本語</th>
+  </tr>
+
+  <!-- Project 1 -->
+  <tr>
+    <td valign="top">
+      <h3>
+        <a href="https://github.com/nikkisenpai27/nihongowithnikki">🌸 Nihongo with Nikki</a>
+      </h3>
+      Gamified daily dashboard for mastering Japanese (JLPT N5 → N1).<br>
+      Features kanji, vocabulary, grammar, reading practice, quizzes, XP system and streaks.
+      <br><br>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+    </td>
+    <td valign="top">
+      <h3>
+        <a href="https://github.com/nikkisenpai27/nihongowithnikki">🌸 日本語 with Nikki</a>
+      </h3>
+      JLPT N5〜N1をマスターするためのゲーム形式の学習ダッシュボード。<br>
+      漢字・語彙・文法・読解・クイズ・XP・ストリーク機能付き。
+      <br><br>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+    </td>
+  </tr>
+
+  <!-- Project 2 -->
+  <tr>
+    <td valign="top">
+      <h3>
+        <a href="https://github.com/nikkisenpai27/Kakkoi-Nihongo">📚 Kakkoi-Nihongo</a>
+      </h3>
+      Free and beautiful web app for learning JLPT N5 Japanese.<br>
+      Includes Hiragana/Katakana charts, N5 kanji, vocabulary, grammar from Minna no Nihongo, quizzes, flashcards and listening practice.
+      <br><br>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+    </td>
+    <td valign="top">
+      <h3>
+        <a href="https://github.com/nikkisenpai27/Kakkoi-Nihongo">📚 かっこいい日本語</a>
+      </h3>
+      JLPT N5を学ぶための無料で美しいWebアプリ。<br>
+      ひらがな・カタカナ表、N5漢字、みんなの日本語の語彙・文法、クイズ、フラッシュカード、リスニング練習を収録。
+      <br><br>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+    </td>
+  </tr>
+
+  <!-- Project 3 -->
+  <tr>
+    <td valign="top">
+      <h3>
+        <a href="https://github.com/nikkisenpai27/blackhole1">🕳️ blackhole1</a>
+      </h3>
+      Real-time WebGL visualization of a Schwarzschild black hole using null-geodesic ray tracing.<br>
+      Explore the photon ring, shadow, and ISCO with interactive controls.
+      <br><br>
+      <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white"/>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+    </td>
+    <td valign="top">
+      <h3>
+        <a href="https://github.com/nikkisenpai27/blackhole1">🕳️ blackhole1</a>
+      </h3>
+      シュヴァルツシルトブラックホールをリアルタイムで可視化するWebGLプロジェクト。<br>
+      光子環・シャドウ・ISCOをインタラクティブに探索できます。
+      <br><br>
+      <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white"/>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+    </td>
+  </tr>
+
+  <!-- Project 4 -->
+  <tr>
+    <td valign="top">
+      <h3>
+        <a href="https://github.com/nikkisenpai27/kept">📌 kept</a>
+      </h3>
+      Modern bookmark manager inspired by Notion, Pinterest and Linktree.<br>
+      Built as a single HTML file — clean, fast and beautiful.
+      <br><br>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+    </td>
+    <td valign="top">
+      <h3>
+        <a href="https://github.com/nikkisenpai27/kept">📌 kept</a>
+      </h3>
+      Notion・Pinterest・Linktreeの良いところを取り入れたモダンなブックマークマネージャー。<br>
+      たった1つのHTMLファイルで動作します。
+      <br><br>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+    </td>
+  </tr>
+
+  <!-- Project 5 -->
+  <tr>
+    <td valign="top">
+      <h3>
+        <a href="https://github.com/nikkisenpai27/studytodo">✅ StudyTodo</a>
+      </h3>
+      Fullstack study dashboard with flashcards, tasks, notes and Pomodoro timer.<br>
+      Perfect tool for focused and organized learning.
+      <br><br>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+    </td>
+    <td valign="top">
+      <h3>
+        <a href="https://github.com/nikkisenpai27/studytodo">✅ StudyTodo</a>
+      </h3>
+      フラッシュカード・タスク・ノート・ポモドーロタイマーを搭載したフルスタック学習ダッシュボード。<br>
+      集中して効率的に勉強するためのツールです。
+      <br><br>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+    </td>
+  </tr>
+</table>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=nikkisenpai27&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A9FEF7&icon_color=FE428E&text_color=c9d1d9&ring_color=A9FEF7&include_all_commits=true&count_private=true" />
+  <img height="180" src="https://streak-stats.demolab.com?user=nikkisenpai27&theme=radical&hide_border=true&background=0D1117&ring=A9FEF7&fire=FE428E&currStreakLabel=A9FEF7&sideLabels=A9FEF7&dates=c9d1d9" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikkisenpai27&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A9FEF7&text_color=c9d1d9&langs_count=8" />
+</div>
+
+<br/>
+
+<!-- Optional: GitHub Trophies (looks really cool) -->
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=nikkisenpai27&theme=radical&no-frame=true&no-bg=true&margin-w=15&column=7" />
+</div>
+
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
