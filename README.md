@@ -314,23 +314,30 @@ Open to **collaborations**, **internships**, and **opportunities**.
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=nikkisenpai27&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A9FEF7&icon_color=FE428E&text_color=c9d1d9&ring_color=A9FEF7&include_all_commits=true&count_private=true" />
-  <img height="180" src="https://streak-stats.demolab.com?user=nikkisenpai27&theme=radical&hide_border=true&background=0D1117&ring=A9FEF7&fire=FE428E&currStreakLabel=A9FEF7&sideLabels=A9FEF7&dates=c9d1d9" />
+  
+  <!-- Big Numbers Highlight -->
+  <img src="https://img.shields.io/badge/Total_Commits-35%2C131-A9FEF7?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=A9FEF7" />
+  <img src="https://img.shields.io/badge/Current_Streak-2531_Days-FE428E?style=for-the-badge&labelColor=0D1117&logo=fire&logoColor=FE428E" />
+  <img src="https://img.shields.io/badge/Longest_Streak-2531_Days-A9FEF7?style=for-the-badge&labelColor=0D1117" />
+
 </div>
 
 <br/>
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikkisenpai27&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A9FEF7&text_color=c9d1d9&langs_count=8" />
+  <!-- Main Stats Card -->
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=nikkisenpai27&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A9FEF7&icon_color=FE428E&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  
+  <!-- Streak Card -->
+  <img height="180" src="https://streak-stats.demolab.com/?user=nikkisenpai27&theme=radical&hide_border=true&background=0D1117&ring=A9FEF7&fire=FE428E&currStreakLabel=A9FEF7&sideLabels=A9FEF7&dates=c9d1d9" alt="GitHub Streak" />
 </div>
 
 <br/>
 
-<!-- Optional: GitHub Trophies (looks really cool) -->
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nikkisenpai27&theme=radical&no-frame=true&no-bg=true&margin-w=15&column=7" />
+  <!-- Top Languages -->
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nikkisenpai27&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A9FEF7&text_color=c9d1d9&langs_count=8" alt="Top Languages" />
 </div>
-
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
