@@ -177,7 +177,9 @@ Open to **collaborations**, **internships**, and **opportunities**.
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-### 🚀 Featured Projects / 注目プロジェクト
+<div align="center">
+  
+# 🚀 Featured Projects / 注目プロジェクト
 
 <table>
   <tr>
@@ -311,6 +313,8 @@ Open to **collaborations**, **internships**, and **opportunities**.
     </td>
   </tr>
 </table>
+
+</div>
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
