@@ -5,7 +5,7 @@
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <p align="center">
-  <img src="./rainbow-typing.svg" alt="Rainbow Typing" width="800" />
+  <img src="./rainbow-typing.svg" alt="Rainbow Typing Animation" width="920" />
 </p>
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
