@@ -5,7 +5,7 @@
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <div align="center">
-  <img src="https://readme-svg-typing-generator.vercel.app/api?lines=こんにちは、Nikki+Senpai+です+👋;Aspiring+Software+Engineer;Future+IT+Developer+in+Japan;Coding+since+2020+%7C+Google+%26+Harvard;Discipline+is+my+boost.;スキルを磨きながら、テクノロジーでインドと日本を繋ぐ。&animation=rainbow&size=26&duration=3200&pause=1000&center=true&vCenter=true&width=850&height=110&font=Fira+Code" alt="Rainbow Typing Animation"/>
+  <img src="https://readme-svg-typing-generator.vercel.app/api?lines=こんにちは、Nikki+Senpai+です+👋;Aspiring+Software+Engineer; Future+IT+Developer+in+Japan; Coding+since+2020+%7C+Google+%26+Harvard; Discipline+is+my+boost.; スキルを磨きながら、テクノロジーでインドと日本を繋ぐ。&animation=rainbow&size=26&duration=3200&pause=1000&center=true&vCenter=true&width=850&height=110&font=Fira+Code" alt="Rainbow Typing Animation"/>
 </div>
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
