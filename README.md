@@ -36,7 +36,7 @@
 
 </div>
 
-<img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" />
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <!-- ═══════════════════ ABOUT ME · ENGLISH | 日本語 (side by side) ═══════════════════ -->
  
@@ -87,7 +87,7 @@
 ▌技術スタック
  
 - **プログラミング言語:** `Java` · `Python` · `C` · `C++` · `JS` · `TS` · `HTML` · `CSS`
-- **Operating Systems:** `Linux` · `Kali Linux` · `Arch Linux` · `Windows`
+- **オペレーティングシステム:** `Linux` · `Kali Linux` · `Arch Linux` · `Windows`
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,ts,linux,arch,kali,windows&theme=dark" />
 <br/>
 <img src="https://skillicons.dev/icons?i=vscode,aws,docker,terraform,githubactions,gitlab,git,github,react,notion,vercel,prometheus&theme=dark" />
@@ -169,7 +169,7 @@ Open to **collaborations**, **internships**, and **opportunities**.
 </tr>
 </table>
 
-<img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" />
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <div align="center">
   <img src="./contribution-status.svg" alt="GitHub Contribution Status" width="100%">
@@ -314,12 +314,17 @@ Open to **collaborations**, **internships**, and **opportunities**.
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=nikkisenpai27&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=nikkisenpai27&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=nikkisenpai27&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<div align="center">
 
----
+# 📊 GitHub Stats
+
+<img src="https://github-readme-stats.shion.dev/api?username=nikkisenpai27&theme=neon&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<br/>
+<img src="https://streak-stats.demolab.com/?user=nikkisenpai27&theme=neon&hide_border=false&starting_year=2020" alt="GitHub Streak" />
+<br/>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=nikkisenpai27&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+
+</div>
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
