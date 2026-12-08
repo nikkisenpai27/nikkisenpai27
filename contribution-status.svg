@@ -833,7 +833,7 @@
 <rect x="40" y="56" width="1020" height="2" fill="url(#line)"/>
 <g class="rise" style="animation-delay:0.1s">
 <rect x="40" y="76" width="320" height="110" rx="10" fill="#17142a" fill-opacity=".6" stroke="#3a2f6b" stroke-width="1.2"/>
-<text x="200" y="130" text-anchor="middle" font-size="36" font-weight="800" fill="#FE428E" filter="url(#tglow)" id="v-total">35,306</text>
+<text x="200" y="130" text-anchor="middle" font-size="36" font-weight="800" fill="#FE428E" filter="url(#tglow)" id="v-total">35,318</text>
 <text class="m" x="200" y="156" text-anchor="middle" font-size="12" letter-spacing="2" fill="#b9b4d6">TOTAL CONTRIBUTIONS</text>
 <text class="m" x="200" y="174" text-anchor="middle" font-size="10" fill="#7d77a8">Jan 1, 2020 - Present</text>
 </g>
@@ -875,7 +875,7 @@
 <text class="m" x="838" y="223" font-size="11" letter-spacing="2" fill="#b9b4d6">REVIEWS</text>
 <text x="1044" y="224" text-anchor="end" font-size="16" font-weight="800" fill="#a78bfa" id="v-reviews">0</text>
 </g>
-<text class="m" x="40" y="258" font-size="11" letter-spacing="2" fill="#A9FEF7">LAST 12 MONTHS &#183; <tspan id="v-last12">24,906</tspan> CONTRIBUTIONS</text>
+<text class="m" x="40" y="258" font-size="11" letter-spacing="2" fill="#A9FEF7">LAST 12 MONTHS &#183; <tspan id="v-last12">24,918</tspan> CONTRIBUTIONS</text>
 <!--HEAT--><text class="m" x="74" y="272" font-size="9" fill="#7d77a8">DEC</text>
 <text class="m" x="142" y="272" font-size="9" fill="#7d77a8">JAN</text>
 <text class="m" x="210" y="272" font-size="9" fill="#7d77a8">FEB</text>
@@ -1259,7 +1259,7 @@
 <rect class="t" style="animation-delay:1.02s,2.31s" x="941" y="380" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-05: 29</title></rect>
 <rect class="t" style="animation-delay:1.04s,2.68s" x="958" y="278" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-06: 23</title></rect>
 <rect class="t" style="animation-delay:1.04s,0.05s" x="958" y="295" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-07: 102</title></rect>
-<rect class="t" style="animation-delay:1.04s,0.42s" x="958" y="312" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-08: 21</title></rect><!--/HEAT-->
+<rect class="t" style="animation-delay:1.04s,0.42s" x="958" y="312" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-08: 33</title></rect><!--/HEAT-->
 <rect x="40" y="403" width="10" height="10" rx="2" fill="#FE428E"/>
 <text class="m" x="56" y="412" font-size="10" fill="#7d77a8">BEST DAY: <tspan id="v-best">2,307</tspan></text>
 <text class="m" x="885" y="412" font-size="10" fill="#7d77a8">LESS</text>
