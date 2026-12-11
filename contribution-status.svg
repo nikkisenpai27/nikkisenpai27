@@ -829,11 +829,11 @@
 <g class="flick" fill="#FE428E" filter="url(#tglow)"><path d="M40 33 L50 39 L40 45 Z"/><path d="M52 33 L62 39 L52 45 Z" fill="#A9FEF7"/></g>
 <text class="flick" x="74" y="44" font-size="17" font-weight="700" letter-spacing="6" fill="#c4b5fd" filter="url(#tglow)">CONTRIBUTION STATUS</text>
 <circle class="live" cx="734" cy="40" r="4" fill="#05FFA1" filter="url(#glow)"/>
-<text class="m" x="1060" y="44" text-anchor="end" font-size="12" letter-spacing="2" fill="#A9FEF7" opacity=".8">@nikkisenpai27 // SYNC <tspan id="v-sync">2026-12-10</tspan></text>
+<text class="m" x="1060" y="44" text-anchor="end" font-size="12" letter-spacing="2" fill="#A9FEF7" opacity=".8">@nikkisenpai27 // SYNC <tspan id="v-sync">2026-12-11</tspan></text>
 <rect x="40" y="56" width="1020" height="2" fill="url(#line)"/>
 <g class="rise" style="animation-delay:0.1s">
 <rect x="40" y="76" width="320" height="110" rx="10" fill="#17142a" fill-opacity=".6" stroke="#3a2f6b" stroke-width="1.2"/>
-<text x="200" y="130" text-anchor="middle" font-size="36" font-weight="800" fill="#FE428E" filter="url(#tglow)" id="v-total">38,080</text>
+<text x="200" y="130" text-anchor="middle" font-size="36" font-weight="800" fill="#FE428E" filter="url(#tglow)" id="v-total">38,104</text>
 <text class="m" x="200" y="156" text-anchor="middle" font-size="12" letter-spacing="2" fill="#b9b4d6">TOTAL CONTRIBUTIONS</text>
 <text class="m" x="200" y="174" text-anchor="middle" font-size="10" fill="#7d77a8">Jan 1, 2020 - Present</text>
 </g>
@@ -841,14 +841,14 @@
 <rect x="390" y="76" width="320" height="110" rx="10" fill="#17142a" fill-opacity=".6" stroke="#3a2f6b" stroke-width="1.2"/>
 <circle cx="550" cy="128" r="36" fill="none" stroke="#2a2548" stroke-width="5"/>
 <circle class="ring" style="--l:226.2" cx="550" cy="128" r="36" fill="none" stroke="url(#ringg)" stroke-width="5" stroke-linecap="round" stroke-dasharray="226.2 226.2" transform="rotate(-90 550 128)" filter="url(#glow)"/>
-<text x="550" y="136" text-anchor="middle" font-size="19" font-weight="800" fill="#F8D847" id="v-cur">2,536</text>
+<text x="550" y="136" text-anchor="middle" font-size="19" font-weight="800" fill="#F8D847" id="v-cur">2,537</text>
 <text class="m" x="550" y="180" text-anchor="middle" font-size="11" letter-spacing="2" fill="#F8D847">CURRENT STREAK</text>
 </g>
 <g class="rise" style="animation-delay:0.5s">
 <rect x="740" y="76" width="320" height="110" rx="10" fill="#17142a" fill-opacity=".6" stroke="#3a2f6b" stroke-width="1.2"/>
-<text x="900" y="130" text-anchor="middle" font-size="36" font-weight="800" fill="#FE428E" filter="url(#tglow)" id="v-long">2,536</text>
+<text x="900" y="130" text-anchor="middle" font-size="36" font-weight="800" fill="#FE428E" filter="url(#tglow)" id="v-long">2,537</text>
 <text class="m" x="900" y="156" text-anchor="middle" font-size="12" letter-spacing="2" fill="#b9b4d6">LONGEST STREAK</text>
-<text class="m" x="900" y="174" text-anchor="middle" font-size="10" fill="#7d77a8"><tspan id="v-range">Jan 1, 2020 - Dec 10, 2026</tspan></text>
+<text class="m" x="900" y="174" text-anchor="middle" font-size="10" fill="#7d77a8"><tspan id="v-range">Jan 1, 2020 - Dec 11, 2026</tspan></text>
 </g>
 <g clip-path="url(#cardsclip)"><path class="sweep" d="M-220 76 H-150 L-190 186 H-260 Z" fill="url(#shine)"/></g>
 <g class="slide" style="animation-delay:0.70s">
@@ -875,7 +875,7 @@
 <text class="m" x="838" y="223" font-size="11" letter-spacing="2" fill="#b9b4d6">REVIEWS</text>
 <text x="1044" y="224" text-anchor="end" font-size="16" font-weight="800" fill="#a78bfa" id="v-reviews">0</text>
 </g>
-<text class="m" x="40" y="258" font-size="11" letter-spacing="2" fill="#A9FEF7">LAST 12 MONTHS &#183; <tspan id="v-last12">26,125</tspan> CONTRIBUTIONS</text>
+<text class="m" x="40" y="258" font-size="11" letter-spacing="2" fill="#A9FEF7">LAST 12 MONTHS &#183; <tspan id="v-last12">26,149</tspan> CONTRIBUTIONS</text>
 <!--HEAT--><text class="m" x="74" y="272" font-size="9" fill="#7d77a8">DEC</text>
 <text class="m" x="142" y="272" font-size="9" fill="#7d77a8">JAN</text>
 <text class="m" x="210" y="272" font-size="9" fill="#7d77a8">FEB</text>
@@ -1261,7 +1261,8 @@
 <rect class="t" style="animation-delay:1.04s,0.05s" x="958" y="295" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-07: 121</title></rect>
 <rect class="t" style="animation-delay:1.04s,0.42s" x="958" y="312" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-08: 52</title></rect>
 <rect class="t" style="animation-delay:1.04s,0.79s" x="958" y="329" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-09: 43</title></rect>
-<rect class="t" style="animation-delay:1.04s,1.16s" x="958" y="346" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-10: 59</title></rect><!--/HEAT-->
+<rect class="t" style="animation-delay:1.04s,1.16s" x="958" y="346" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-10: 59</title></rect>
+<rect class="t" style="animation-delay:1.04s,1.53s" x="958" y="363" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-11: 24</title></rect><!--/HEAT-->
 <rect x="40" y="403" width="10" height="10" rx="2" fill="#FE428E"/>
 <text class="m" x="56" y="412" font-size="10" fill="#7d77a8">BEST DAY: <tspan id="v-best">2,307</tspan></text>
 <text class="m" x="885" y="412" font-size="10" fill="#7d77a8">LESS</text>
@@ -1277,15 +1278,15 @@
 <!--LANGS--><g transform="translate(0 464)"><g clip-path="url(#barclip)">
 <rect class="grow" style="animation-delay:0.90s" x="40.0" y="0" width="666.1" height="12" fill="#3178c6"/>
 <rect class="grow" style="animation-delay:1.05s" x="708.1" y="0" width="163.9" height="12" fill="#e34c26"/>
-<rect class="grow" style="animation-delay:1.20s" x="874.0" y="0" width="73.1" height="12" fill="#b07219"/>
+<rect class="grow" style="animation-delay:1.20s" x="873.9" y="0" width="73.1" height="12" fill="#b07219"/>
 <rect class="grow" style="animation-delay:1.35s" x="949.1" y="0" width="49.3" height="12" fill="#3572A5"/>
 <rect class="grow" style="animation-delay:1.50s" x="1000.3" y="0" width="48.3" height="12" fill="#f1e05a"/>
 <rect class="grow" style="animation-delay:1.65s" x="1050.7" y="0" width="9.3" height="12" fill="#f34b7d"/>
 <path class="sweep2" d="M-220 0 H-150 L-170 12 H-240 Z" fill="url(#shine)"/></g></g>
 <g class="slide" style="animation-delay:1.40s"><circle cx="46.0" cy="500" r="5" fill="#3178c6" filter="url(#glow)"/><text x="58.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">TypeScript</text><text class="m" x="58.0" y="518" font-size="10" fill="#7d77a8">65.95%</text></g>
-<g class="slide" style="animation-delay:1.50s"><circle cx="216.0" cy="500" r="5" fill="#e34c26" filter="url(#glow)"/><text x="228.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">HTML</text><text class="m" x="228.0" y="518" font-size="10" fill="#7d77a8">16.23%</text></g>
+<g class="slide" style="animation-delay:1.50s"><circle cx="216.0" cy="500" r="5" fill="#e34c26" filter="url(#glow)"/><text x="228.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">HTML</text><text class="m" x="228.0" y="518" font-size="10" fill="#7d77a8">16.22%</text></g>
 <g class="slide" style="animation-delay:1.60s"><circle cx="386.0" cy="500" r="5" fill="#b07219" filter="url(#glow)"/><text x="398.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">Java</text><text class="m" x="398.0" y="518" font-size="10" fill="#7d77a8">7.24%</text></g>
 <g class="slide" style="animation-delay:1.70s"><circle cx="556.0" cy="500" r="5" fill="#3572A5" filter="url(#glow)"/><text x="568.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">Python</text><text class="m" x="568.0" y="518" font-size="10" fill="#7d77a8">4.88%</text></g>
-<g class="slide" style="animation-delay:1.80s"><circle cx="726.0" cy="500" r="5" fill="#f1e05a" filter="url(#glow)"/><text x="738.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">JavaScript</text><text class="m" x="738.0" y="518" font-size="10" fill="#7d77a8">4.79%</text></g>
+<g class="slide" style="animation-delay:1.80s"><circle cx="726.0" cy="500" r="5" fill="#f1e05a" filter="url(#glow)"/><text x="738.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">JavaScript</text><text class="m" x="738.0" y="518" font-size="10" fill="#7d77a8">4.78%</text></g>
 <g class="slide" style="animation-delay:1.90s"><circle cx="896.0" cy="500" r="5" fill="#f34b7d" filter="url(#glow)"/><text x="908.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">C++</text><text class="m" x="908.0" y="518" font-size="10" fill="#7d77a8">0.92%</text></g><!--/LANGS-->
 </svg>
