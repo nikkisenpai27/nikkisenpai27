@@ -39,137 +39,193 @@
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <!-- ═══════════════════ ABOUT ME · ENGLISH | 日本語 (side by side) ═══════════════════ -->
- 
+
 <table>
 <tr>
 <th width="50%" align="center">
 🇬🇧 ENGLISH
- 
 </th>
 <th width="50%" align="center">
 🇯🇵 日本語
- 
 </th>
 </tr>
+
 <!-- About Me -->
 <tr>
 <td valign="top">
 ▌𝗔𝗯𝗼𝘂𝘁 𝗠𝗲
- 
-- ⚡ **Coding since 2020** | Learning from `Google` & `Harvard` & `YouTube` & `website` & `DSA`
-- 🧠 **Interests:** Software Engineering, AI, and Data Networking
-- 🗾 Japanese Language Course @ **関西国際学院** *(Kansai International Gakuin)*
-- 💻 Computer Science Course @ **大阪情報コンピュータ専門学校 OIC** *(Osaka Information Computer College)*
-- 🎯 **Goal:** Work as an IT Developer in Japan
+
+- ⚡ **Coding since 2020** · Learning from Google, Harvard, YouTube, websites & DSA  
+- 🧠 **Interests:** Software Engineering, AI, Data Networking, Cybersecurity & building soft, useful tools  
+- 🗾 Japanese Language Course @ **関西国際学院** *(Kansai International Gakuin)* · Currently aiming for **JLPT N2**  
+- 💻 Computer Science Course @ **大阪情報コンピュータ専門学校 OIC**  
+- 🎯 **Goal:** Become an IT Developer in Japan  
+- ♟️ Chess player (~2000 ELO) · enjoys quiet strategic nights  
+- 🍳 Self-proclaimed **Chef** who experiments with recipes after long coding sessions  
 </td>
 <td valign="top">
 ▌自己紹介
- 
-- ⚡ **2020年から**プログラミングを学習中 | `Google`や`Harvard`や`YouTube`や`website`や`DSA` の講座で学習
-- 🧠 **興味分野:** ソフトウェアエンジニアリング、AI、データネットワーキング
-- 🗾 **関西国際学院**にて日本語コースを受講
-- 💻 **大阪情報コンピュータ専門学校（OIC）**にて情報処理コースを受講
-- 🎯 **目標:** 日本でITエンジニアとして働くこと
+
+- ⚡ **2020年から**プログラミングを学習中 · Google・Harvard・YouTube・website・DSA で学んでいます  
+- 🧠 **興味分野:** ソフトウェアエンジニアリング、AI、データネットワーキング、サイバーセキュリティ、あたたかいツール作り  
+- 🗾 **関西国際学院**にて日本語コースを受講中 · 現在 **JLPT N2** を目指しています  
+- 💻 **大阪情報コンピュータ専門学校（OIC）**にて情報処理コースを受講  
+- 🎯 **目標:** 日本でITエンジニアとして働くこと  
+- ♟️ チェス好き（約2000 ELO）· 静かな戦略の夜が好き  
+- 🍳 コーディングのあとにレシピを試す、自称**シェフ**  
 </td>
 </tr>
+
 <!-- Tech Stack -->
 <tr>
 <td valign="top">
 ▌𝗧𝗲𝗰𝗵 𝗦𝘁𝗮𝗰𝗸
- 
-- **Languages:** `Java` · `Python` · `C` · `C++` · `JS` · `TS` · `HTML` · `CSS`
-- **Operating Systems:** `Linux` · `Kali Linux` · `Arch Linux` · `Windows`
+
+- **Languages:** `Java` · `Python` · `C` · `C++` · `JS` · `TS` · `HTML` · `CSS`  
+- **Operating Systems:** `Linux` · `Kali Linux` · `Arch Linux` · `Windows`  
+- **Also exploring:** Next.js, Tailwind, WebGL, GitHub Actions & cozy frontend vibes  
+
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,ts,linux,arch,kali,windows&theme=dark" />
 <br/>
 <img src="https://skillicons.dev/icons?i=vscode,aws,docker,terraform,githubactions,gitlab,git,github,react,notion,vercel,prometheus&theme=dark" />
 </td>
 <td valign="top">
 ▌技術スタック
- 
-- **プログラミング言語:** `Java` · `Python` · `C` · `C++` · `JS` · `TS` · `HTML` · `CSS`
-- **オペレーティングシステム:** `Linux` · `Kali Linux` · `Arch Linux` · `Windows`
+
+- **プログラミング言語:** `Java` · `Python` · `C` · `C++` · `JS` · `TS` · `HTML` · `CSS`  
+- **オペレーティングシステム:** `Linux` · `Kali Linux` · `Arch Linux` · `Windows`  
+- **さらに学んでいるもの:** Next.js、Tailwind、WebGL、GitHub Actions、あたたかいフロントエンドの世界  
+
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,ts,linux,arch,kali,windows&theme=dark" />
 <br/>
 <img src="https://skillicons.dev/icons?i=vscode,aws,docker,terraform,githubactions,gitlab,git,github,react,notion,vercel,prometheus&theme=dark" />
 </td>
 </tr>
-<!-- Data Networking -->
+
+<!-- Data Networking & Cyber -->
 <tr>
 <td valign="top">
-▌𝙳𝚊𝚝𝚊 𝙽𝚎𝚝𝚠𝚘𝚛𝚔𝚒𝚗𝚐
- 
-- Learning core networking fundamentals: **TCP/IP, sockets, and network protocols**
-- Building tools that work directly with the network layer *(e.g., port scanning, traffic analysis)*
-- Comfortable developing in Linux-based environments (`Kali Linux`, `Arch Linux`) for network-focused projects
+▌𝙳𝚊𝚝𝚊 𝙽𝚎𝚝𝚠𝚘𝚛𝚔𝚒𝚗𝚐 & 𝙲𝚢𝚋𝚎𝚛
+
+- Learning core networking fundamentals: **TCP/IP, sockets, and network protocols**  
+- Building tools that work directly with the network layer *(port scanning, traffic analysis…)*  
+- Comfortable developing in Linux environments (`Kali Linux`, `Arch Linux`)  
+- Creating beginner-friendly cybersecurity notes, checklists & labs (**Cyberduck**)  
 </td>
 <td valign="top">
-▌データネットワーキング
- 
-- **TCP/IP、ソケット、ネットワークプロトコル**などの基礎を学習中
-- ネットワーク層を直接扱うツールを開発 *（例: ポートスキャナー、トラフィック解析など）*
-- Linux環境（`Kali Linux`、`Arch Linux`）でのネットワーク関連の開発経験
+▌データネットワーキング & サイバー
+
+- **TCP/IP、ソケット、ネットワークプロトコル**などの基礎を学習中  
+- ネットワーク層を直接扱うツールを開発 *（ポートスキャナー、トラフィック解析など）*  
+- Linux環境（`Kali Linux`、`Arch Linux`）での開発経験  
+- 初心者向けのサイバーセキュリティノート・チェックリスト・ラボを作成中（**Cyberduck**）  
 </td>
 </tr>
+
+<!-- Featured Creations -->
+<tr>
+<td valign="top">
+▌🌸 𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚍 𝙲𝚛𝚎𝚊𝚝𝚒𝚘𝚗𝚜
+
+- **Nihongo with Nikki** — A cozy, gamified home for JLPT N5→N1 (kanji, vocab, grammar, reading, listening, stories, XP & streaks)  
+- **Kakkoi-Nihongo** — Soft & beautiful free space for JLPT N5 with Minna no Nihongo  
+- **blackhole1** — Real-time WebGL visualization of a Schwarzschild black hole  
+- **kept** — Calm single-file bookmark manager (Notion × Pinterest vibes)  
+- **StudyTodo** — Gentle fullstack study dashboard with flashcards, notes & Pomodoro  
+</td>
+<td valign="top">
+▌🌸 注目の作品
+
+- **日本語 with Nikki** — JLPT N5〜N1を優しく学べる、あたたかいゲーム形式の学習ホーム  
+- **かっこいい日本語** — みんなの日本語を使った、柔らかく美しい無料N5学習スペース  
+- **blackhole1** — リアルタイムWebGLで描くシュヴァルツシルト・ブラックホール  
+- **kept** — NotionとPinterestの良さを詰めた、静かなひとつのHTMLファイル  
+- **StudyTodo** — フラッシュカード・ノート・ポモドーロ付きの、優しい学習ダッシュボード  
+</td>
+</tr>
+
 <!-- Motto -->
 <tr>
 <td valign="top" align="center">
 ▌𝓜𝓸𝓽𝓽𝓸
- 
-> ### *"Discipline is my boost."*
- 
-<sub>I stay consistent and focused in **coding**, **Japanese**, and **building my tech career**.</sub>
- 
+
+> ### *“Discipline is my boost.”*
+
+<sub>
+I stay consistent and focused in **coding**, **Japanese**, and building my tech career.  
+A cup of tea, a quiet desk, soft light, and steady progress every day.
+</sub>
 </td>
 <td valign="top" align="center">
 ▌モットー
- 
+
 > ### 「規律は私の原動力です。」
- 
-<sub>コーディング、日本語学習、キャリア構築において、一貫性と集中力を保っています。</sub>
- 
+
+<sub>
+コーディング、日本語学習、キャリア構築において、一貫性と集中力を保っています。  
+お茶を淹れて、静かな机で、やわらかい光の中、毎日少しずつ進んでいきます。
+</sub>
 </td>
 </tr>
+
 <!-- Beyond Code -->
 <tr>
 <td valign="top">
 ▌𝔅𝔢𝔶𝔬𝔫𝔡 ℭ𝔬𝔡𝔢
- 
-- 🍳 Cooking & experimenting with recipes
-- 🗂 Keeping things organized and efficient
+
+- 🍳 Cooking & experimenting with recipes  
+- 🗂 Keeping things organized and efficient  
+- ♟️ Playing chess on quiet evenings (~2000 ELO)  
+- 🍵 Soft study nights with Japanese, code, and warm tea  
 </td>
 <td valign="top">
 ▌コード以外の時間
- 
-- 🍳 料理やレシピの実験
-- 🗂 物事を整理し、効率的に保つこと
+
+- 🍳 料理やレシピの実験  
+- 🗂 物事を整理し、効率的に保つこと  
+- ♟️ 静かな夜にチェスを楽しむ（約2000 ELO）  
+- 🍵 日本語とコードと温かいお茶の、やわらかい勉強の夜  
 </td>
 </tr>
+
 <!-- Connect -->
 <tr>
 <td valign="top" align="center">
 ▌ＣＯＮＮＥＣＴ
- 
+
 Open to **collaborations**, **internships**, and **opportunities**.
- 
+
 <a href="https://www.linkedin.com/in/nikhil-tomar27/"><img src="https://img.shields.io/badge/LinkedIn-Connect-A9FEF7?style=for-the-badge&logo=linkedin&logoColor=141321&labelColor=141321" /></a>
- 
-<samp><i>Building skills. Bridging India & Japan through technology.</i></samp>
- 
+
+<br><br>
+Also on Discord · LeetCode · ORCID
+
+<samp><i>
+Building skills. Bridging India & Japan through technology.<br>
+Let’s make something warm and gentle together.
+</i></samp>
 </td>
 <td valign="top" align="center">
 ▌連絡先
- 
+
 コラボレーション、インターンシップ、機会を歓迎します。
- 
+
 <a href="https://www.linkedin.com/in/nikhil-tomar27/"><img src="https://img.shields.io/badge/LinkedIn-Connect-FE428E?style=for-the-badge&logo=linkedin&logoColor=141321&labelColor=141321" /></a>
- 
-<samp><i>スキルを磨きながら、テクノロジーでインドと日本を繋ぐ。</i></samp>
- 
+
+<br><br>
+Discord · LeetCode · ORCID でもつながれます
+
+<samp><i>
+スキルを磨きながら、テクノロジーでインドと日本を繋ぐ。<br>
+一緒にあたたかくて優しいものを作りましょう。
+</i></samp>
 </td>
 </tr>
 </table>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+<div align="center">
+<img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" />
+</div>
 
 <div align="center">
   <img src="./contribution-status.svg" alt="GitHub Contribution Status" width="100%">
