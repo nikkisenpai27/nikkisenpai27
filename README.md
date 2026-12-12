@@ -38,6 +38,12 @@
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
+<a href="https://leetcode.com/u/nikkisenpai27/">
+  <img src="./assets/leetcode-card.svg" alt="LeetCode stats" width="100%"/>
+</a>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
 <!-- ═══════════════════ ABOUT ME · ENGLISH | 日本語 (side by side) ═══════════════════ -->
 
 <table>
