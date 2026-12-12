@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate assets/leetcode-card.svg from live LeetCode data (stdlib only)."""
-import base64, datetime as dt, json, os, sys, textwrap, urllib.request
+import base64, datetime as dt, json, os, sys, textwrap, time, urllib.request
 from xml.sax.saxutils import escape
 
 USERNAME = os.environ.get("LEETCODE_USERNAME", "nikkisenpai27")
@@ -24,10 +24,26 @@ def gql(variables):
         "https://leetcode.com/graphql",
         data=json.dumps({"query": QUERY, "variables": variables}).encode(),
         headers={"Content-Type": "application/json", "Referer": "https://leetcode.com",
-                 "User-Agent": UA},
+                 "Origin": "https://leetcode.com", "Accept": "application/json", "User-Agent": UA},
     )
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)["data"]
+    last = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)["data"]
+        except Exception as e:
+            last = e
+            print(f"LeetCode request failed (try {attempt + 1}/3): {e}", file=sys.stderr)
+            time.sleep(5 * (attempt + 1))
+    sys.exit(f"Could not reach LeetCode: {last}")
+
+
+def local_avatar():
+    path = os.environ.get("AVATAR_FALLBACK", "assets/pfp.jpg")
+    if os.path.exists(path):
+        with open(path, "rb") as f:
+            return "data:image/jpeg;base64," + base64.b64encode(f.read()).decode()
+    return None
 
 
 def fetch_avatar(url):
@@ -36,9 +52,9 @@ def fetch_avatar(url):
         with urllib.request.urlopen(req, timeout=30) as r:
             mime = r.headers.get_content_type() or "image/png"
             return f"data:{mime};base64," + base64.b64encode(r.read()).decode()
-    except Exception as e:  # avatar is optional
-        print("avatar fetch failed:", e, file=sys.stderr)
-        return None
+    except Exception as e:  # fall back to the picture saved in the repo
+        print("avatar fetch failed, using local file:", e, file=sys.stderr)
+        return local_avatar()
 
 
 def collect():
@@ -65,7 +81,7 @@ def collect():
         "username": user["username"],
         "rank": user["profile"]["ranking"],
         "bio": (user["profile"]["aboutMe"] or "").strip(),
-        "avatar": fetch_avatar(user["profile"]["userAvatar"]) if user["profile"]["userAvatar"] else None,
+        "avatar": (fetch_avatar(user["profile"]["userAvatar"]) if user["profile"]["userAvatar"] else local_avatar()),
         "streak": cal_cur["streak"], "active": cal_cur["totalActiveDays"],
         "year_subs": year_subs,
     }
@@ -185,7 +201,7 @@ text{font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 
     # stat boxes
     rank = f'#{d["rank"]:,}' if d["rank"] else "N/A"
-    boxes = [("GLOBAL RANK", rank, 112), ("STREAK", (f'{d["streak"]} d' if d["streak"] is not None else "—"), 92),
+    boxes = [("GLOBAL RANK", rank, 112), (d.get("streak_label", "STREAK"), (f'{d["streak"]} d' if d["streak"] is not None else "—"), 92),
              ("ACTIVE DAYS", ("—" if d["active"] is None else str(d["active"])), 92),
              ("SUBMISSIONS 1Y", ("—" if d["year_subs"] is None else str(d["year_subs"])), 98)]
     x = 497
@@ -224,14 +240,14 @@ text{font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
     today = d["today"]
     last_sun = today - dt.timedelta(days=(today.weekday() + 1) % 7)
     start = last_sun - dt.timedelta(weeks=25)
-    a('<text x="525" y="162" class="m" font-size="10" letter-spacing="1">CONTRIBUTIONS · LAST 26 WEEKS</text>')
+    a('<text x="525" y="158" class="m" font-size="10" letter-spacing="1">CONTRIBUTIONS · LAST 26 WEEKS</text>')
     for col in range(26):
         for row in range(7):
             day = start + dt.timedelta(days=col * 7 + row)
             if day > today:
                 continue
             n = d["days"].get(day, 0)
-            a(f'<rect x="{525 + col*15}" y="{174 + row*15}" width="12" height="12" rx="3" fill="{heat_color(n)}"><title>{day}: {n}</title></rect>')
+            a(f'<rect x="{525 + col*15}" y="{171 + row*15}" width="12" height="12" rx="3" fill="{heat_color(n)}"><title>{day}{"" if d.get("approx") else f": {n}"}</title></rect>')
 
     # footer
     a(f'<text x="40" y="{H-16}" class="d" font-size="10" letter-spacing="3">✦ CODE · SOLVE · REPEAT ✦</text>')
