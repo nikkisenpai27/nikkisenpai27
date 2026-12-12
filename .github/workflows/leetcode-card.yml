@@ -2,8 +2,12 @@ name: Update LeetCode card
 
 on:
   schedule:
-    - cron: "30 0 * * *"   # every day, 00:30 UTC (06:00 IST)
-  workflow_dispatch:        # lets you run it manually from the Actions tab
+    - cron: "30 0 * * *"      # every day at 00:30 UTC (06:00 IST)
+  workflow_dispatch:           # manual run from the Actions tab
+  push:
+    paths:
+      - "scripts/leetcode_card.py"
+      - ".github/workflows/leetcode-card.yml"
 
 permissions:
   contents: write
@@ -18,10 +22,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate card
+      - name: Generate card from live LeetCode data
         env:
           LEETCODE_USERNAME: nikkisenpai27
           OUT_PATH: assets/leetcode-card.svg
+          AVATAR_FALLBACK: assets/pfp.jpg
         run: python scripts/leetcode_card.py
 
       - name: Commit if changed
