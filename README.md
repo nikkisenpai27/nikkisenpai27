@@ -447,20 +447,6 @@ Discord · LeetCode · ORCID でもつながれます
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <div align="center">
-
-# 📊 GitHub Stats
-
-<img src="https://github-readme-stats.shion.dev/api?username=nikkisenpai27&theme=neon&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<br/>
-<img src="https://streak-stats.demolab.com/?user=nikkisenpai27&theme=neon&hide_border=false&starting_year=2020" alt="GitHub Streak" />
-<br/>
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=nikkisenpai27&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-
-</div>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nikkisenpai27/nikkisenpai27/output/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nikkisenpai27/nikkisenpai27/output/github-snake.svg">
