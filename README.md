@@ -465,3 +465,7 @@ Discord · LeetCode · ORCID でもつながれます
 <p align="center">
   <img src="./footer.svg" width="100%" alt="NIKKI SENPAI night in Japan footer" />
 </p>
+
+<p align="center">
+  <img src="./footer1.svg" alt="NIKKI SENPAI footer" width="100%">
+</p>
