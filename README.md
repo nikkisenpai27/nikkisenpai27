@@ -457,3 +457,7 @@ Discord · LeetCode · ORCID でもつながれます
 <br/>
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+<p align="center">
+  <img src="./footer.svg" width="100%" alt="NIKKI SENPAI night in Japan footer" />
+</p>
