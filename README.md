@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./header-v4.svg" alt="NIKKI SENPAI header" width="100%">
+</p>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
 <div align="center">
   <img src="banner.svg" alt="NIKKI SENPAI — matrix banner" width="100%" />
 </div>
