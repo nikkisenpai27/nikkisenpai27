@@ -17,7 +17,7 @@ from pathlib import Path
 USER = os.environ.get("GH_USER", "nikkisenpai27")
 TOKEN = os.environ.get("GH_TOKEN", "")
 SVG = Path(os.environ.get("SVG", "contribution-status.svg"))
-START_YEAR = int(os.environ.get("START_YEAR", "2020"))
+START_YEAR = int(os.environ.get("START_YEAR", "2019"))
 
 YEAR_Q = """query($l:String!,$f:DateTime!,$t:DateTime!){user(login:$l){
   contributionsCollection(from:$f,to:$t){

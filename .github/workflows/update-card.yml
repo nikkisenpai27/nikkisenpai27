@@ -34,7 +34,7 @@ jobs:
         env:
           GH_USER: ${{ github.repository_owner }}
           GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
-          START_YEAR: "2020"
+          START_YEAR: "2019"
         run: python update_card.py
 
       - name: Add profile stats panel
