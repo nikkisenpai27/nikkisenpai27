@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - update_card.py
+      - upgrade_card.py
       - .github/workflows/update-card.yml
 
 permissions:
@@ -35,6 +36,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
           START_YEAR: "2020"
         run: python update_card.py
+
+      - name: Add profile stats panel
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+        run: python upgrade_card.py contribution-status.svg
 
       - name: Commit & push if changed
         run: |
