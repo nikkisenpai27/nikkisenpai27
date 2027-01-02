@@ -830,11 +830,11 @@
 <g class="flick" fill="#FE428E" filter="url(#tglow)"><path d="M40 33 L50 39 L40 45 Z"/><path d="M52 33 L62 39 L52 45 Z" fill="#A9FEF7"/></g>
 <text class="flick" x="74" y="44" font-size="17" font-weight="700" letter-spacing="6" fill="#c4b5fd" filter="url(#tglow)">CONTRIBUTION STATUS</text>
 <circle class="live" cx="734" cy="40" r="4" fill="#05FFA1" filter="url(#glow)"/>
-<text class="m" x="1060" y="44" text-anchor="end" font-size="12" letter-spacing="2" fill="#A9FEF7" opacity=".8">@nikkisenpai27 // SYNC <tspan id="v-sync">2027-01-01</tspan></text>
+<text class="m" x="1060" y="44" text-anchor="end" font-size="12" letter-spacing="2" fill="#A9FEF7" opacity=".8">@nikkisenpai27 // SYNC <tspan id="v-sync">2027-01-02</tspan></text>
 <rect x="40" y="56" width="1020" height="2" fill="url(#line)"/>
 <g class="rise" style="animation-delay:0.1s">
 <rect x="40" y="76" width="320" height="110" rx="10" fill="#17142a" fill-opacity=".6" stroke="#3a2f6b" stroke-width="1.2"/>
-<text x="200" y="130" text-anchor="middle" font-size="36" font-weight="800" fill="#FE428E" filter="url(#tglow)" id="v-total">308,198</text>
+<text x="200" y="130" text-anchor="middle" font-size="36" font-weight="800" fill="#FE428E" filter="url(#tglow)" id="v-total">308,205</text>
 <text class="m" x="200" y="156" text-anchor="middle" font-size="12" letter-spacing="2" fill="#b9b4d6">TOTAL CONTRIBUTIONS</text>
 <text class="m" x="200" y="174" text-anchor="middle" font-size="10" fill="#7d77a8">Jan 1, 2020 - Present</text>
 </g>
@@ -842,14 +842,14 @@
 <rect x="390" y="76" width="320" height="110" rx="10" fill="#17142a" fill-opacity=".6" stroke="#3a2f6b" stroke-width="1.2"/>
 <circle cx="550" cy="128" r="36" fill="none" stroke="#2a2548" stroke-width="5"/>
 <circle class="ring" style="--l:226.2" cx="550" cy="128" r="36" fill="none" stroke="url(#ringg)" stroke-width="5" stroke-linecap="round" stroke-dasharray="226.2 226.2" transform="rotate(-90 550 128)" filter="url(#glow)"/>
-<text x="550" y="136" text-anchor="middle" font-size="19" font-weight="800" fill="#F8D847" id="v-cur">2,923</text>
+<text x="550" y="136" text-anchor="middle" font-size="19" font-weight="800" fill="#F8D847" id="v-cur">2,924</text>
 <text class="m" x="550" y="180" text-anchor="middle" font-size="11" letter-spacing="2" fill="#F8D847">CURRENT STREAK</text>
 </g>
 <g class="rise" style="animation-delay:0.5s">
 <rect x="740" y="76" width="320" height="110" rx="10" fill="#17142a" fill-opacity=".6" stroke="#3a2f6b" stroke-width="1.2"/>
-<text x="900" y="130" text-anchor="middle" font-size="36" font-weight="800" fill="#FE428E" filter="url(#tglow)" id="v-long">2,923</text>
+<text x="900" y="130" text-anchor="middle" font-size="36" font-weight="800" fill="#FE428E" filter="url(#tglow)" id="v-long">2,924</text>
 <text class="m" x="900" y="156" text-anchor="middle" font-size="12" letter-spacing="2" fill="#b9b4d6">LONGEST STREAK</text>
-<text class="m" x="900" y="174" text-anchor="middle" font-size="10" fill="#7d77a8"><tspan id="v-range">Jan 1, 2019 - Jan 1, 2027</tspan></text>
+<text class="m" x="900" y="174" text-anchor="middle" font-size="10" fill="#7d77a8"><tspan id="v-range">Jan 1, 2019 - Jan 2, 2027</tspan></text>
 </g>
 <g clip-path="url(#cardsclip)"><path class="sweep" d="M-220 76 H-150 L-190 186 H-260 Z" fill="url(#shine)"/></g>
 <g class="slide" style="animation-delay:0.70s">
@@ -876,7 +876,7 @@
 <text class="m" x="838" y="223" font-size="11" letter-spacing="2" fill="#b9b4d6">REVIEWS</text>
 <text x="1044" y="224" text-anchor="end" font-size="16" font-weight="800" fill="#a78bfa" id="v-reviews">0</text>
 </g>
-<text class="m" x="40" y="258" font-size="11" letter-spacing="2" fill="#A9FEF7">LAST 12 MONTHS &#183; <tspan id="v-last12">120,073</tspan> CONTRIBUTIONS</text>
+<text class="m" x="40" y="258" font-size="11" letter-spacing="2" fill="#A9FEF7">LAST 12 MONTHS &#183; <tspan id="v-last12">120,080</tspan> CONTRIBUTIONS</text>
 <!--HEAT--><text class="m" x="91" y="272" font-size="9" fill="#7d77a8">JAN</text>
 <text class="m" x="159" y="272" font-size="9" fill="#7d77a8">FEB</text>
 <text class="m" x="227" y="272" font-size="9" fill="#7d77a8">MAR</text>
@@ -1262,7 +1262,8 @@
 <rect class="t" style="animation-delay:1.04s,0.42s" x="958" y="312" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-29: 255</title></rect>
 <rect class="t" style="animation-delay:1.04s,0.79s" x="958" y="329" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-30: 214</title></rect>
 <rect class="t" style="animation-delay:1.04s,1.16s" x="958" y="346" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2026-12-31: 321</title></rect>
-<rect class="t" style="animation-delay:1.04s,1.53s" x="958" y="363" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2027-01-01: 161</title></rect><!--/HEAT-->
+<rect class="t" style="animation-delay:1.04s,1.53s" x="958" y="363" width="14" height="14" rx="3" fill="#05FFA1" stroke="#05FFA1" stroke-opacity=".35" stroke-width="2"><title>2027-01-01: 161</title></rect>
+<rect class="c" style="animation-delay:1.04s" x="958" y="380" width="14" height="14" rx="3" fill="#05d484"><title>2027-01-02: 7</title></rect><!--/HEAT-->
 <rect x="40" y="403" width="10" height="10" rx="2" fill="#FE428E"/>
 <text class="m" x="56" y="412" font-size="10" fill="#7d77a8">BEST DAY: <tspan id="v-best">17,006</tspan></text>
 <text class="m" x="885" y="412" font-size="10" fill="#7d77a8">LESS</text>
@@ -1276,19 +1277,19 @@
 <text class="m" x="40" y="454" font-size="11" letter-spacing="2" fill="#A9FEF7">MOST USED LANGUAGES</text>
 <rect x="40" y="464" width="1020" height="12" rx="6" fill="#2a2548"/>
 <!--LANGS--><g transform="translate(0 464)"><g clip-path="url(#barclip)">
-<rect class="grow" style="animation-delay:0.90s" x="40.0" y="0" width="666.0" height="12" fill="#3178c6"/>
-<rect class="grow" style="animation-delay:1.05s" x="708.0" y="0" width="184.4" height="12" fill="#e34c26"/>
-<rect class="grow" style="animation-delay:1.20s" x="894.4" y="0" width="66.1" height="12" fill="#b07219"/>
-<rect class="grow" style="animation-delay:1.35s" x="962.6" y="0" width="43.0" height="12" fill="#3572A5"/>
-<rect class="grow" style="animation-delay:1.50s" x="1007.5" y="0" width="42.6" height="12" fill="#f1e05a"/>
-<rect class="grow" style="animation-delay:1.65s" x="1052.1" y="0" width="7.9" height="12" fill="#f34b7d"/>
+<rect class="grow" style="animation-delay:0.90s" x="40.0" y="0" width="662.5" height="12" fill="#3178c6"/>
+<rect class="grow" style="animation-delay:1.05s" x="704.5" y="0" width="183.6" height="12" fill="#e34c26"/>
+<rect class="grow" style="animation-delay:1.20s" x="890.1" y="0" width="65.8" height="12" fill="#b07219"/>
+<rect class="grow" style="animation-delay:1.35s" x="957.9" y="0" width="46.2" height="12" fill="#3572A5"/>
+<rect class="grow" style="animation-delay:1.50s" x="1006.1" y="0" width="43.8" height="12" fill="#f1e05a"/>
+<rect class="grow" style="animation-delay:1.65s" x="1051.9" y="0" width="8.1" height="12" fill="#663399"/>
 <path class="sweep2" d="M-220 0 H-150 L-170 12 H-240 Z" fill="url(#shine)"/></g></g>
-<g class="slide" style="animation-delay:1.40s"><circle cx="46.0" cy="500" r="5" fill="#3178c6" filter="url(#glow)"/><text x="58.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">TypeScript</text><text class="m" x="58.0" y="518" font-size="10" fill="#7d77a8">65.94%</text></g>
-<g class="slide" style="animation-delay:1.50s"><circle cx="216.0" cy="500" r="5" fill="#e34c26" filter="url(#glow)"/><text x="228.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">HTML</text><text class="m" x="228.0" y="518" font-size="10" fill="#7d77a8">18.26%</text></g>
-<g class="slide" style="animation-delay:1.60s"><circle cx="386.0" cy="500" r="5" fill="#b07219" filter="url(#glow)"/><text x="398.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">Java</text><text class="m" x="398.0" y="518" font-size="10" fill="#7d77a8">6.55%</text></g>
-<g class="slide" style="animation-delay:1.70s"><circle cx="556.0" cy="500" r="5" fill="#3572A5" filter="url(#glow)"/><text x="568.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">Python</text><text class="m" x="568.0" y="518" font-size="10" fill="#7d77a8">4.25%</text></g>
-<g class="slide" style="animation-delay:1.80s"><circle cx="726.0" cy="500" r="5" fill="#f1e05a" filter="url(#glow)"/><text x="738.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">JavaScript</text><text class="m" x="738.0" y="518" font-size="10" fill="#7d77a8">4.22%</text></g>
-<g class="slide" style="animation-delay:1.90s"><circle cx="896.0" cy="500" r="5" fill="#f34b7d" filter="url(#glow)"/><text x="908.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">C++</text><text class="m" x="908.0" y="518" font-size="10" fill="#7d77a8">0.78%</text></g><!--/LANGS-->
+<g class="slide" style="animation-delay:1.40s"><circle cx="46.0" cy="500" r="5" fill="#3178c6" filter="url(#glow)"/><text x="58.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">TypeScript</text><text class="m" x="58.0" y="518" font-size="10" fill="#7d77a8">65.59%</text></g>
+<g class="slide" style="animation-delay:1.50s"><circle cx="216.0" cy="500" r="5" fill="#e34c26" filter="url(#glow)"/><text x="228.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">HTML</text><text class="m" x="228.0" y="518" font-size="10" fill="#7d77a8">18.18%</text></g>
+<g class="slide" style="animation-delay:1.60s"><circle cx="386.0" cy="500" r="5" fill="#b07219" filter="url(#glow)"/><text x="398.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">Java</text><text class="m" x="398.0" y="518" font-size="10" fill="#7d77a8">6.51%</text></g>
+<g class="slide" style="animation-delay:1.70s"><circle cx="556.0" cy="500" r="5" fill="#3572A5" filter="url(#glow)"/><text x="568.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">Python</text><text class="m" x="568.0" y="518" font-size="10" fill="#7d77a8">4.58%</text></g>
+<g class="slide" style="animation-delay:1.80s"><circle cx="726.0" cy="500" r="5" fill="#f1e05a" filter="url(#glow)"/><text x="738.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">JavaScript</text><text class="m" x="738.0" y="518" font-size="10" fill="#7d77a8">4.34%</text></g>
+<g class="slide" style="animation-delay:1.90s"><circle cx="896.0" cy="500" r="5" fill="#663399" filter="url(#glow)"/><text x="908.0" y="504" font-size="12" font-weight="600" fill="#e6e3ff">CSS</text><text class="m" x="908.0" y="518" font-size="10" fill="#7d77a8">0.80%</text></g><!--/LANGS-->
 <!--EXTRA--><g>
 <rect x="40" y="530" width="1020" height="2" fill="url(#line)"/>
 <text class="m" x="40" y="556" font-size="11" letter-spacing="2" fill="#A9FEF7">PROFILE STATS</text>
@@ -1301,7 +1302,7 @@
 <text x="534" y="596" text-anchor="end" font-size="17" font-weight="800" fill="#F8D847">423</text>
 <rect x="556" y="568" width="248" height="44" rx="8" fill="#17142a" stroke="#FE428E" stroke-opacity=".45"/>
 <text class="m" x="570" y="595" font-size="11" letter-spacing="1" fill="#b9b4d6">PROFILE VIEWS</text>
-<text x="790" y="596" text-anchor="end" font-size="17" font-weight="800" fill="#FE428E">n/a</text>
+<text x="790" y="596" text-anchor="end" font-size="17" font-weight="800" fill="#FE428E">0</text>
 <rect x="812" y="568" width="248" height="44" rx="8" fill="#17142a" stroke="#05FFA1" stroke-opacity=".45"/>
 <text class="m" x="826" y="595" font-size="11" letter-spacing="1" fill="#b9b4d6">FOLLOWERS</text>
 <text x="1046" y="596" text-anchor="end" font-size="17" font-weight="800" fill="#05FFA1">16</text>
@@ -1310,7 +1311,7 @@
 <text x="534" y="648" text-anchor="end" font-size="17" font-weight="800" fill="#A9FEF7">0</text>
 <rect x="556" y="620" width="248" height="44" rx="8" fill="#17142a" stroke="#a78bfa" stroke-opacity=".45"/>
 <text class="m" x="570" y="647" font-size="11" letter-spacing="1" fill="#b9b4d6">PUBLIC REPOS</text>
-<text x="790" y="648" text-anchor="end" font-size="17" font-weight="800" fill="#a78bfa">86</text>
+<text x="790" y="648" text-anchor="end" font-size="17" font-weight="800" fill="#a78bfa">87</text>
 <rect x="812" y="620" width="248" height="44" rx="8" fill="#17142a" stroke="#05FFA1" stroke-opacity=".45"/>
 <text class="m" x="826" y="647" font-size="11" letter-spacing="1" fill="#b9b4d6">CONTRIBUTED TO</text>
 <text x="1046" y="648" text-anchor="end" font-size="17" font-weight="800" fill="#05FFA1">3</text></g><!--/EXTRA-->
